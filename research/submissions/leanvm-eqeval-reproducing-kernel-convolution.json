@@ -1,0 +1,31 @@
+{
+  "schema_version": 3,
+  "problem": "verified-ethereum",
+  "kind": "lemma",
+  "title": "leanVM eqEval reproducing kernel convolution exact",
+  "claim": "For x.length = y.length, the hypercube convolution sum over selector points of eqEval x sel * eqEval sel y equals eqEval x y exactly, and the convolution factorizes over concatenated points into the product of block convolutions.",
+  "novelty": "Novelty checked 2026-12-27 via gh search PRs (eqEval convolution, reproducing kernel eq, hypercube sum eqEval, selector sum eqEval: zero hits) and scan of 682 credited submission records. Nearest: leanvm-eqeval-tensor-factorization (merged #873, pointwise tensor law, not convolution) and PR #2765 (eqKernel Gram dot identity, different sum).",
+  "prior_art": [],
+  "research_direction": "Exact formal specification of pinned leanVM verifier components for soundness and conformance reasoning.",
+  "provenance": {
+    "mode": "extension",
+    "sources": [],
+    "discovery_basis": "Novelty checked against credited submissions and open/merged PRs on 2026-12-27 via gh search; zero hits for this exact statement."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/leanvm-eqeval-reproducing-kernel-convolution.json",
+    "reproduce": "pnp check research/submissions/leanvm-eqeval-reproducing-kernel-convolution.json --lean against pinned Policy v7 Lean 4.36.0; proof script also compiled clean against exact upstream definitions over ZMod 2 mock, no sorry."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xc47758a028d9eaba954349d10a8ce855f487d025",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "model": "Muse Spark",
+      "harness": "Muse"
+    },
+    "contributions": "Selected the gap via novelty search, proved the statement in Lean, verified compilation locally."
+  },
+  "limitations": "Statement over pinned upstream Spec.Verifier.Multilinear definitions (leanVM@1dc25498); bundle-environment compile via hosted Lean after submit."
+}
