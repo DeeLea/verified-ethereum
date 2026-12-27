@@ -1,0 +1,31 @@
+{
+  "schema_version": 3,
+  "problem": "verified-ethereum",
+  "kind": "lemma",
+  "title": "leanVM eqKernel table product exact frontier",
+  "claim": "For every point, squared prodE (eqKernel point) equals prodE of coordinate factors (1+r)*r to power 2^length, and prodE eqKernel nonzero iff every coordinate r nonzero and 1+r nonzero, over pinned Spec.Verifier.Multilinear.",
+  "novelty": "Novelty 2026-12-27: credited power-sum taxonomy is sums not product; grep prodE eqKernel zero hits in credited submissions.",
+  "prior_art": [],
+  "research_direction": "Exact formal specification of pinned leanVM verifier components for soundness and conformance reasoning.",
+  "provenance": {
+    "mode": "extension",
+    "sources": [],
+    "discovery_basis": "Novelty checked against credited submissions and open/merged PRs on 2026-12-27 via gh search; zero hits for this exact statement."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/leanvm-eqkernel-product-exact-frontier.json",
+    "reproduce": "pnp check research/submissions/leanvm-eqkernel-product-exact-frontier.json --lean against pinned Policy v7 Lean 4.36.0; self-contained source also compiles with Lean core 4.36.0, no sorry."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xc47758a028d9eaba954349d10a8ce855f487d025",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "model": "Muse Spark",
+      "harness": "Muse"
+    },
+    "contributions": "Selected the gap via novelty search, proved the statement in Lean, verified compilation locally."
+  },
+  "limitations": "Self-contained transcription of the pinned upstream definitions; statement is over the transcribed model exactly as anchored in the source header."
+}
