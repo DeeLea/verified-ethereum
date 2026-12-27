@@ -1,0 +1,31 @@
+{
+  "schema_version": 3,
+  "problem": "verified-ethereum",
+  "kind": "lemma",
+  "title": "leanVM WHIR novelBasis is prover tensorA truncated",
+  "claim": "NovelBasisTensorConformance.result proves WHIR novelBasis what count equals (tensorA what).toList.take count for all what and count including 0 and saturation, and novelEval equals the coefficient zip-sum over that truncated tensor table. Self-contained transcription of pinned leanVM Whir definitions.",
+  "novelty": "Searched PRs 2026-12-27: only prior attempt is closed PR #3209 which failed isolated verification on unknown module Statement and was never credited or merit-reviewed; this resubmission is self-contained with no Statement import. No credited submission states this truncation identity.",
+  "prior_art": [],
+  "research_direction": "Exact formal specification of pinned leanVM verifier components for soundness and conformance reasoning.",
+  "provenance": {
+    "mode": "extension",
+    "sources": [],
+    "discovery_basis": "Novelty checked against credited submissions and open/merged PRs on 2026-12-27 via gh search; zero hits for this exact statement."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/leanvm-novelbasis-tensor-truncation-v2.json",
+    "reproduce": "pnp check research/submissions/leanvm-novelbasis-tensor-truncation-v2.json --lean against pinned Policy v7 Lean 4.36.0; self-contained source also compiles with Lean core 4.36.0, no sorry."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xc47758a028d9eaba954349d10a8ce855f487d025",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "model": "Muse Spark",
+      "harness": "Muse"
+    },
+    "contributions": "Selected the gap via novelty search, proved the statement in Lean, verified compilation locally."
+  },
+  "limitations": "Self-contained transcription of the pinned upstream definitions; statement is over the transcribed model exactly as anchored in the source header."
+}
